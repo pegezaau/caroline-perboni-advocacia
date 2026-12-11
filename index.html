@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Dra. Caroline Perboni | Direito Previdenciário em Caxias do Sul</title>
 <meta name="description" content="Advogada em Caxias do Sul. Direito Previdenciário, Cível, Sucessões, Família e Imobiliário. Planejamento sucessório, doações, herança e benefícios do INSS, com atendimento próximo e linguagem clara.">
+<script>document.documentElement.classList.add('js');setTimeout(function(){document.querySelectorAll('.reveal,.reveal-grupo').forEach(function(el){el.classList.add('visivel')})},3500);</script>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -44,10 +45,12 @@ nav a:hover{color:var(--caramelo)}
 .provas{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:30px}
 .provas span{background:var(--branco);border:1px solid var(--linha);border-radius:999px;padding:7px 15px;font-size:13.5px;font-weight:700;color:var(--marrom)}
 .hero-ctas{display:flex;flex-wrap:wrap;gap:14px}
-.hero-foto{position:relative}
-.hero-foto .arco{border-radius:999px 999px 24px 24px;overflow:hidden;border:6px solid var(--branco);box-shadow:0 24px 50px rgba(74,50,32,.22)}
+.hero-foto{position:relative;max-width:440px;margin:0 auto;width:100%}
+.hero-foto .arco-fundo{position:absolute;inset:6% 4% 0 4%;border-radius:999px 999px 28px 28px;background:linear-gradient(180deg,#6B4A2E,var(--marrom))}
+.hero-foto .anel{position:absolute;inset:2.5% 0 0 0;border-radius:999px 999px 32px 32px;border:2px solid var(--dourado);opacity:.55;pointer-events:none}
+.hero-foto img.recortada{position:relative;display:block;width:100%;height:auto;filter:drop-shadow(0 24px 34px rgba(74,50,32,.3))}
 .arco img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}
-.citacao{margin-top:20px;background:var(--marrom);color:var(--creme);border-radius:18px;padding:20px 24px;font-family:'Fraunces',serif;font-size:19px;font-style:italic;line-height:1.45}
+.citacao{margin-top:40px;background:var(--marrom);color:var(--creme);border-radius:18px;padding:22px 28px;font-family:'Fraunces',serif;font-size:20px;font-style:italic;line-height:1.45;text-align:center}
 .citacao small{display:block;margin-top:8px;font-family:'Manrope',sans-serif;font-style:normal;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dourado)}
 section{padding:72px 0}
 .sec-head{max-width:680px;margin-bottom:44px}
@@ -119,6 +122,18 @@ footer a{color:var(--creme);font-weight:700}
   .brand b{font-size:16px}
   .brand small{font-size:10px}
 }
+
+/* --- reveal on scroll --- */
+.js .reveal,.js .reveal-grupo>*{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s cubic-bezier(.22,.61,.36,1)}
+.js .reveal.visivel,.js .reveal-grupo.visivel>*{opacity:1;transform:none}
+.js .reveal-grupo.visivel>*:nth-child(2){transition-delay:.09s}
+.js .reveal-grupo.visivel>*:nth-child(3){transition-delay:.18s}
+.js .reveal-grupo.visivel>*:nth-child(4){transition-delay:.27s}
+.js .reveal-grupo.visivel>*:nth-child(5){transition-delay:.36s}
+@media (prefers-reduced-motion:reduce){
+  .js .reveal,.js .reveal-grupo>*{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
 </style>
 </head>
 <body>
@@ -157,21 +172,25 @@ footer a{color:var(--creme);font-weight:700}
           <a class="btn claro" href="#areas">Ver áreas de atuação</a>
         </div>
       </div>
-      <div class="hero-foto">
-        <div class="arco"><img src="foto-caroline.svg" alt="Dra. Caroline Perboni, advogada em Caxias do Sul" width="720" height="960"></div>
-        <div class="citacao">“Planejar o futuro é manter suas escolhas mesmo sem poder reafirmá-las.”<small>Dra. Caroline Perboni</small></div>
+      <div class="hero-foto reveal">
+        <div class="arco-fundo" aria-hidden="true"></div>
+        <div class="anel" aria-hidden="true"></div>
+        <img class="recortada" src="foto-recortada.svg" alt="Dra. Caroline Perboni, advogada em Caxias do Sul" width="720" height="960">
       </div>
+    </div>
+    <div class="wrap">
+      <div class="citacao reveal">“Planejar o futuro é manter suas escolhas mesmo sem poder reafirmá-las.”<small>Dra. Caroline Perboni</small></div>
     </div>
   </div>
 
   <section>
     <div class="wrap">
-      <div class="sec-head">
+      <div class="sec-head reveal">
         <p class="eyebrow">Quando procurar ajuda</p>
         <h2>Situações que pedem orientação antes de virar problema</h2>
         <p>Muita gente só procura um advogado quando o prazo apertou ou o conflito já começou. Em vários casos, uma conversa cedo muda o rumo da história.</p>
       </div>
-      <div class="dores">
+      <div class="dores reveal-grupo">
         <div class="dor">
           <p class="num">01</p>
           <h3>Benefício negado pelo INSS</h3>
@@ -193,32 +212,32 @@ footer a{color:var(--creme);font-weight:700}
 
   <section class="areas-sec" id="areas">
     <div class="wrap">
-      <div class="sec-head">
+      <div class="sec-head reveal">
         <p class="eyebrow">Áreas de atuação</p>
         <h2>Em que posso ajudar você</h2>
         <p>Atuação autônoma em Caxias do Sul, com foco em previdenciário e cível, e no cuidado com o patrimônio e as relações da sua família.</p>
       </div>
-      <div class="area">
+      <div class="area reveal">
         <span class="n">01</span>
         <div><h3>Direito Previdenciário</h3><p>Aposentadorias, pensões, auxílios e benefícios do INSS, incluindo a análise de pedidos negados e a organização dos seus documentos e contribuições.</p></div>
         <a href="https://wa.me/5554981523645?text=Ol%C3%A1%2C%20Dra.%20Caroline%2C%20tudo%20bem%3F%20Preciso%20de%20ajuda%20com%20um%20benef%C3%ADcio%20do%20INSS." target="_blank" rel="noopener">Perguntar no WhatsApp</a>
       </div>
-      <div class="area">
+      <div class="area reveal">
         <span class="n">02</span>
         <div><h3>Planejamento sucessório e doações</h3><p>Doação de imóveis com regras de proteção, reserva de usufruto e organização do patrimônio em vida, para as suas escolhas continuarem valendo.</p></div>
         <a href="https://wa.me/5554981523645?text=Ol%C3%A1%2C%20Dra.%20Caroline%2C%20tudo%20bem%3F%20Quero%20entender%20como%20planejar%20a%20sucess%C3%A3o%20da%20minha%20fam%C3%ADlia." target="_blank" rel="noopener">Perguntar no WhatsApp</a>
       </div>
-      <div class="area">
+      <div class="area reveal">
         <span class="n">03</span>
         <div><h3>Sucessões e inventários</h3><p>Inventário, partilha e herança, com atenção às dívidas do falecido e aos direitos de cada herdeiro, buscando o caminho menos desgastante para a família.</p></div>
         <a href="https://wa.me/5554981523645?text=Ol%C3%A1%2C%20Dra.%20Caroline%2C%20tudo%20bem%3F%20Preciso%20de%20ajuda%20com%20invent%C3%A1rio%20e%20heran%C3%A7a." target="_blank" rel="noopener">Perguntar no WhatsApp</a>
       </div>
-      <div class="area">
+      <div class="area reveal">
         <span class="n">04</span>
         <div><h3>Direito de Família</h3><p>Divórcio, guarda, pensão e acordos familiares tratados com escuta e respeito, inclusive quando não há acordo entre as partes.</p></div>
         <a href="https://wa.me/5554981523645?text=Ol%C3%A1%2C%20Dra.%20Caroline%2C%20tudo%20bem%3F%20Preciso%20de%20ajuda%20com%20uma%20quest%C3%A3o%20de%20fam%C3%ADlia." target="_blank" rel="noopener">Perguntar no WhatsApp</a>
       </div>
-      <div class="area">
+      <div class="area reveal">
         <span class="n">05</span>
         <div><h3>Direito Imobiliário e Cível</h3><p>Usucapião, contratos, compra e venda e pendências de imóveis, além de questões cíveis do dia a dia que pedem uma análise cuidadosa.</p></div>
         <a href="https://wa.me/5554981523645?text=Ol%C3%A1%2C%20Dra.%20Caroline%2C%20tudo%20bem%3F%20Preciso%20de%20ajuda%20com%20um%20im%C3%B3vel." target="_blank" rel="noopener">Perguntar no WhatsApp</a>
@@ -228,11 +247,11 @@ footer a{color:var(--creme);font-weight:700}
 
   <section id="como-funciona">
     <div class="wrap">
-      <div class="sec-head">
+      <div class="sec-head reveal">
         <p class="eyebrow">Como funciona</p>
         <h2>Um caminho simples, do primeiro contato à decisão</h2>
       </div>
-      <div class="passos">
+      <div class="passos reveal-grupo">
         <div class="passo">
           <div class="num">1</div>
           <h3>Você chama no WhatsApp</h3>
@@ -254,10 +273,10 @@ footer a{color:var(--creme);font-weight:700}
 
   <section id="sobre" style="padding-top:0">
     <div class="wrap sobre-grid">
-      <div class="sobre-foto">
+      <div class="sobre-foto reveal">
         <div class="arco"><img src="foto-caroline.svg" alt="Dra. Caroline Perboni" width="720" height="960" loading="lazy"></div>
       </div>
-      <div class="sobre-txt">
+      <div class="sobre-txt reveal">
         <p class="eyebrow">Sobre</p>
         <h2>Olá, sou a Dra. Caroline Perboni</h2>
         <p>Advogada em Caxias do Sul, atuo de forma autônoma com Direito Previdenciário e Cível, e com os temas que cercam a vida das famílias: sucessões, doações, herança e imóveis.</p>
@@ -275,8 +294,8 @@ footer a{color:var(--creme);font-weight:700}
 
   <div class="faixa">
     <div class="wrap">
-      <h2>Por que conversar antes de decidir</h2>
-      <div class="difs">
+      <h2 class="reveal">Por que conversar antes de decidir</h2>
+      <div class="difs reveal-grupo">
         <div class="dif">
           <h3>Planejamento, não improviso</h3>
           <p>Doação, inventário e benefício previdenciário têm regras próprias. Planejar com antecedência evita conflitos e perdas que depois não têm volta.</p>
@@ -294,7 +313,7 @@ footer a{color:var(--creme);font-weight:700}
   </div>
 
   <section class="cta-final">
-    <div class="wrap">
+    <div class="wrap reveal">
       <h2>Quer entender o seu caso com calma?</h2>
       <p>Chame no WhatsApp e conte o que está acontecendo. Eu retorno com os próximos passos possíveis para a sua situação.</p>
       <a class="btn" href="https://wa.me/5554981523645?text=Ol%C3%A1%2C%20Dra.%20Caroline%2C%20tudo%20bem%3F%20Vi%20o%20seu%20site%20e%20gostaria%20de%20conversar%20sobre%20o%20meu%20caso." target="_blank" rel="noopener">Começar a conversa</a>
@@ -302,7 +321,7 @@ footer a{color:var(--creme);font-weight:700}
   </section>
 
   <section class="contato-sec" id="contato">
-    <div class="wrap contato-grid">
+    <div class="wrap contato-grid reveal">
       <div>
         <p class="eyebrow">Contato</p>
         <h2 style="font-size:clamp(28px,3.6vw,40px);margin-bottom:16px">Fale comigo</h2>
@@ -367,6 +386,17 @@ document.getElementById('formContato').addEventListener('submit', function(e){
   texto += ' Vi o seu site e gostaria de conversar.';
   window.open('https://wa.me/5554981523645?text=' + encodeURIComponent(texto), '_blank');
 });
+
+(function(){
+  var alvos=document.querySelectorAll('.reveal,.reveal-grupo');
+  if(!('IntersectionObserver' in window)||window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    alvos.forEach(function(el){el.classList.add('visivel')});return;
+  }
+  var io=new IntersectionObserver(function(entradas){
+    entradas.forEach(function(e){if(e.isIntersecting){e.target.classList.add('visivel');io.unobserve(e.target)}});
+  },{threshold:.15,rootMargin:'0px 0px -40px 0px'});
+  alvos.forEach(function(el){io.observe(el)});
+})();
 </script>
 </body>
 </html>
